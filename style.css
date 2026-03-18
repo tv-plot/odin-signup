@@ -1,0 +1,166 @@
+roboto-odin-signup {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+html {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    line-height: 1.5;
+    font-size: 12px;
+    font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+    letter-spacing: 0.03em;
+    background-color: black;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+div.main-container {
+    display: flex;
+    flex-direction: row;
+    width: 75%;
+}
+
+div.sidebar {
+    position: relative;
+}
+
+div.sidebar > img {
+    display: block;
+    height: 100vh;
+    object-fit: cover;
+}
+
+.odin-logo-container {
+    background-color: rgba(105, 105, 105, 0.5);
+    position: absolute;
+    top: 300px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.odin-logo {
+    padding-left: 220px;
+}
+
+.odin-logo-container span {
+    font-size: 60px;
+    color: white;
+}
+
+.photo-credits {
+    position: absolute;
+    bottom: 10px;
+    left: 200px;
+    color: white;
+}
+
+.photo-credits a {
+    color: white;
+    text-decoration: underline;
+}
+
+form {
+    background-color: rgb(245, 242, 242);
+    flex: 1;
+    padding-top: 75px;
+    display: flex;
+    flex-direction: column;
+}
+
+div.large-text {
+    font-size: 20px;
+    font-weight: bold;
+    padding-bottom: 20px;
+}
+
+.signup-form-header {
+    padding: 40px 120px 40px 30px;
+}
+
+.signup-form-body {
+    background-color: white;
+    padding-left: 30px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+div.signup-form-footer {
+    padding-top: 20px;
+    padding-left: 30px;
+    box-shadow: 0 -1px 10px rgb(192, 190, 190) inset;
+    flex: 1;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: row;
+    padding-bottom: 15px;
+}
+
+.form-widget {
+    padding-right: 50px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-widget label {
+    text-transform: uppercase;
+    padding-bottom: 5px;
+}
+
+.form-widget input {
+    height: 30px;
+    width: 250px;
+    border: 2px solid rgb(245, 242, 242);
+    border-radius: 5px;
+    padding-left: 5px;
+    box-sizing: border-box;
+}
+
+.form-widget input:focus {
+    outline: none;
+    border: 1px solid rgb(132, 129, 129);
+}
+
+.form-widget input:invalid {
+    outline: none;
+    border: 1px solid rgb(217, 30, 30);
+}
+
+.form-row button {
+    font-size: 16px;
+    font-weight: bold;
+    height: 50px;
+    width: 200px;
+    border: 0 solid black;
+    border-radius: 5px;
+    background-color: rgb(218, 89, 89);
+    color: white;
+    cursor: pointer;
+}
+
+.form-row a {
+    color: rgb(218, 89, 89);
+}
+
+.form-row.have-account {
+    font-size: 14px;
+}
+
+span.emphasize {
+    font-style: italic;
+}
